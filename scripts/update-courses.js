@@ -388,7 +388,34 @@ async function syncCourses() {
   const shouldPush = args.includes('--push') || args.includes('--all')
   const shouldDeploy = args.includes('--deploy') || args.includes('--all')
 
-  // IDEMPOTENCY GUARD: If no data changes, do not touch data files on disk!
+  // Build Sync Report (always refreshed so last-checked/updated timestamp stays current
+  // and scheduled CI runs keep repository activity alive)
+  const syncReport = {
+    timestamp: new Date().toISOString(),
+    sourceRepo: 'NalishJain/IIITD-PYQs',
+    branch: 'main',
+    stats: {
+      totalSubjects: result.length,
+      totalFiles,
+      previousTotalFiles: prevTotalFiles,
+      newFilesCount: addedFilesList.length,
+      removedFilesCount: removedFilesList.length
+    },
+    newlyAddedSubjects,
+    removedSubjects,
+    recentAddedFiles: addedFilesList.slice(0, 100),
+    subjectSummaries
+  }
+
+  for (const reportPath of [publicSyncReportPath, srcSyncReportPath]) {
+    const dir = path.dirname(reportPath)
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true })
+    }
+    fs.writeFileSync(reportPath, JSON.stringify(syncReport, null, 2) + '\n', 'utf8')
+  }
+
+  // IDEMPOTENCY GUARD: If no course data changes, leave courseData.json untouched
   if (!hasChanges) {
     console.log('\n' + '='.repeat(70))
     console.log('✨ EVERYTHING IS ALREADY UP-TO-DATE!')
@@ -396,7 +423,7 @@ async function syncCourses() {
     console.log(`📚 Total Subjects:       ${result.length} (up-to-date)`)
     console.log(`📄 Total Course Files:   ${totalFiles.toLocaleString()} (up-to-date)`)
     console.log(`🔒 Added: 0, Removed: 0`)
-    console.log(`⚡ Datasets left untouched on disk to prevent redundant Git commits.`)
+    console.log(`⚡ Course datasets left untouched; refreshed syncReport.json timestamp.`)
     console.log('='.repeat(70) + '\n')
 
     if (shouldDeploy) {
@@ -416,37 +443,6 @@ async function syncCourses() {
   fs.writeFileSync(srcCourseDataPath, jsonContent, 'utf8')
   // 2. Write public/courseData.json (for direct static fetches & PWA precache)
   fs.writeFileSync(publicCourseDataPath, jsonContent, 'utf8')
-
-  // Build Sync Report
-  const syncReport = {
-    timestamp: new Date().toISOString(),
-    sourceRepo: 'NalishJain/IIITD-PYQs',
-    branch: 'main',
-    stats: {
-      totalSubjects: result.length,
-      totalFiles,
-      previousTotalFiles: prevTotalFiles,
-      newFilesCount: addedFilesList.length,
-      removedFilesCount: removedFilesList.length
-    },
-    newlyAddedSubjects,
-    removedSubjects,
-    recentAddedFiles: addedFilesList.slice(0, 100),
-    subjectSummaries
-  }
-
-  // Ensure public/data directory exists
-  const publicDataDir = path.dirname(publicSyncReportPath)
-  if (!fs.existsSync(publicDataDir)) {
-    fs.mkdirSync(publicDataDir, { recursive: true })
-  }
-  const srcDataDir = path.dirname(srcSyncReportPath)
-  if (!fs.existsSync(srcDataDir)) {
-    fs.mkdirSync(srcDataDir, { recursive: true })
-  }
-
-  fs.writeFileSync(srcSyncReportPath, JSON.stringify(syncReport, null, 2) + '\n', 'utf8')
-  fs.writeFileSync(publicSyncReportPath, JSON.stringify(syncReport, null, 2) + '\n', 'utf8')
 
   // Output Full Information
   console.log('\n' + '='.repeat(70))

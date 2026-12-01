@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-09-24T21:48:21.838Z",
+  "timestamp": "2026-12-01T12:06:11.946Z",
   "sourceRepo": "NalishJain/IIITD-PYQs",
   "branch": "main",
   "stats": {
     "totalSubjects": 98,
     "totalFiles": 1708,
-    "previousTotalFiles": 1731,
+    "previousTotalFiles": 1708,
     "newFilesCount": 0,
-    "removedFilesCount": 1
+    "removedFilesCount": 0
   },
   "newlyAddedSubjects": [],
   "removedSubjects": [],
@@ -188,7 +188,7 @@
       "years": [
         "2023"
       ],
-      "diff": -22
+      "diff": 0
     },
     {
       "subject": "CGAS",
@@ -196,7 +196,7 @@
       "years": [
         "2024"
       ],
-      "diff": -1
+      "diff": 0
     },
     {
       "subject": "CM",
