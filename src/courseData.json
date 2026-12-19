@@ -6703,6 +6703,141 @@
     "subject": "M4",
     "years": [
       {
+        "year": "2025",
+        "files": [
+          {
+            "path": "M4/M4 2025/tests/End_Sem_Solutions.pdf",
+            "name": "End_Sem_Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Mass_spring_solution.pdf",
+            "name": "Mass_spring_solution.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tests/Mid Sem Solutions.pdf",
+            "name": "Mid Sem Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/parctise_sheet-12.pdf",
+            "name": "parctise_sheet-12.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Practice Sheet 5.pdf",
+            "name": "Practice Sheet 5.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Practice sheet 8.pdf",
+            "name": "Practice sheet 8.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/practice sheet 11.pdf",
+            "name": "practice sheet 11.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/practice_sheet 4.pdf",
+            "name": "practice_sheet 4.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Practice_sheet_9.pdf",
+            "name": "Practice_sheet_9.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Practice_sheet-2.pdf",
+            "name": "Practice_sheet-2.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Practice_sheet3.pdf",
+            "name": "Practice_sheet3.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Practise Sheet 10.pdf",
+            "name": "Practise Sheet 10.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/Practise_Sheet_1.pdf",
+            "name": "Practise_Sheet_1.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/PractiseSheet6.pdf",
+            "name": "PractiseSheet6.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/practice ques/PractiseSheet7.pdf",
+            "name": "PractiseSheet7.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tests/Quiz 1 Solutions.pdf",
+            "name": "Quiz 1 Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tests/Quiz 2 Solutions.pdf",
+            "name": "Quiz 2 Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tests/Quiz 3 Solutions.pdf",
+            "name": "Quiz 3 Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tut 2.pdf",
+            "name": "Tut 2.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tut 8 Solutions.pdf",
+            "name": "Tut 8 Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tut Solution 3.pdf",
+            "name": "Tut Solution 3.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tut_1 Solutions.pdf",
+            "name": "Tut_1 Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tutorial 4 Solutions.pdf",
+            "name": "Tutorial 4 Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tutorial 5 Solutions.pdf",
+            "name": "Tutorial 5 Solutions.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tutorial 6.pdf",
+            "name": "Tutorial 6.pdf",
+            "type": "pdf"
+          },
+          {
+            "path": "M4/M4 2025/tut/Tutorial 7 Solutions.pdf",
+            "name": "Tutorial 7 Solutions.pdf",
+            "type": "pdf"
+          }
+        ]
+      },
+      {
         "year": "2024",
         "files": [
           {
