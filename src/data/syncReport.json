@@ -1,174 +1,17 @@
 {
-  "timestamp": "2026-12-19T03:19:06.862Z",
+  "timestamp": "2026-12-20T02:59:36.838Z",
   "sourceRepo": "NalishJain/IIITD-PYQs",
   "branch": "main",
   "stats": {
     "totalSubjects": 98,
     "totalFiles": 1734,
-    "previousTotalFiles": 1708,
-    "newFilesCount": 26,
+    "previousTotalFiles": 1734,
+    "newFilesCount": 0,
     "removedFilesCount": 0
   },
   "newlyAddedSubjects": [],
   "removedSubjects": [],
-  "recentAddedFiles": [
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "End_Sem_Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Mass_spring_solution.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Mid Sem Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "parctise_sheet-12.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Practice Sheet 5.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Practice sheet 8.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "practice sheet 11.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "practice_sheet 4.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Practice_sheet_9.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Practice_sheet-2.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Practice_sheet3.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Practise Sheet 10.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Practise_Sheet_1.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "PractiseSheet6.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "PractiseSheet7.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Quiz 1 Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Quiz 2 Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Quiz 3 Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tut 2.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tut 8 Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tut Solution 3.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tut_1 Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tutorial 4 Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tutorial 5 Solutions.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tutorial 6.pdf",
-      "type": "pdf"
-    },
-    {
-      "subject": "M4",
-      "year": "2025",
-      "name": "Tutorial 7 Solutions.pdf",
-      "type": "pdf"
-    }
-  ],
+  "recentAddedFiles": [],
   "subjectSummaries": [
     {
       "subject": "ABIN",
@@ -782,7 +625,7 @@
         "2023",
         "2021"
       ],
-      "diff": 26
+      "diff": 0
     },
     {
       "subject": "MAD",
